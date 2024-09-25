@@ -4,7 +4,6 @@
 - 💡 [Suggest Feature](https://github.com/MCreator-Examples/Mo-Tool-Tiers/discussions/categories/suggest-feature)
 
 # Getting Started
-- 📑 [List of Tags](https://github.com/MCreator-Examples/Mo-Tool-Tiers/wiki/List-of-Tags)
 - 📑 [List of Tool Tiers](https://github.com/MCreator-Examples/Mo-Tool-Tiers/wiki/List-of-Tool-Tiers)
 
 # MCreator Use
