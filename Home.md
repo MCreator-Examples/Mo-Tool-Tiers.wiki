@@ -3,3 +3,6 @@ We've added support for a multi-tool tier system using Minecraft tags. You’re 
 
 ## GETTING STARTED
 - [List of Tags](https://github.com/MCreator-Examples/Mo-Tool-Teirs/wiki/List-of-Tags)
+- [List of Tool Tiers](https://github.com/MCreator-Examples/Mo-Tool-Teirs/wiki/List-of-Tool-Tiers)
+## MCREATOR EXAMPLES
+- [MCreator Player Break Procedure](https://github.com/MCreator-Examples/Mo-Tool-Teirs/wiki/MCreator-Player-Break-Procedure)
