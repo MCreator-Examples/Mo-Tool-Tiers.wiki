@@ -21,7 +21,7 @@ For a simple block-breaking system
 
 ![image](https://github.com/user-attachments/assets/6f756b68-a002-4dec-8a7f-5e82837d869b)
 
-### Procedure download
+## Procedure download
 [player_break_block_procedure.zip](https://github.com/user-attachments/files/17126326/player_break_block_procedure.zip)
 
 
@@ -37,6 +37,6 @@ For an advanced block-breaking system
 
 ![image](https://github.com/user-attachments/assets/0a515bdf-bc55-4f2b-ac55-49a386c5d071)  
 
-### Procedure download
+## Procedure download
 [player_break_block_procedure.zip](https://github.com/user-attachments/files/17126245/player_break_block_procedure.zip)
 
