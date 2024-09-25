@@ -9,4 +9,4 @@
 # GitHub Pages
 - 📚 [Read Wiki]()
 - 🐞 [Report Issue]()
-- 💡 [Suggest Feature]()
+- 💡 [Suggest Feature](https://github.com/MCreator-Examples/Mo-Tool-Tiers/discussions/categories/suggest-feature)
