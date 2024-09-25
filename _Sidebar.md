@@ -8,5 +8,5 @@
 
 # GitHub Pages
 - 📚 [Read Wiki]()
-- 🐞 [Report Issue]()
+- 🐞 [Report Issue](https://github.com/MCreator-Examples/Mo-Tool-Tiers/issues)
 - 💡 [Suggest Feature](https://github.com/MCreator-Examples/Mo-Tool-Tiers/discussions/categories/suggest-feature)
