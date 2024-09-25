@@ -1,4 +1,6 @@
 # Getting Started
+- 📑 [List of Tags](https://github.com/MCreator-Examples/Mo-Tool-Tiers/wiki/List-of-Tags)
+- 📑 [List of Tool Tiers](https://github.com/MCreator-Examples/Mo-Tool-Tiers/wiki/List-of-Tool-Tiers)
 
 # MCreator Use
 - 🧩 [MCreator Player Break Procedures](https://github.com/MCreator-Examples/Mo-Tool-Tiers/wiki/MCreator-Player-Break-Procedure)
