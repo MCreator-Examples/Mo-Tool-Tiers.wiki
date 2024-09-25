@@ -11,7 +11,7 @@ All tags are located under the ``mo_tool_tiers`` namespace.
 | strong_stone | STONE | * | |
 | weak_metal | METAL | * | |
 | normal_metal | METAL | * | Iron Tools |
-| strong metal | METAL | * | |
+| strong_metal | METAL | * | |
 | weak_gemstone | GEMSTONE | * | |
 | normal_gemstone | GEMSTONE | * | Diamond Tools |
 | strong_gemstone | GEMSTONE | * | |
