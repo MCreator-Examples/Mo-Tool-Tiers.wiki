@@ -1,3 +1,7 @@
+# Using tags
+You can find information about this mods tool tags on this page.
+- [List of Tool Tiers](https://github.com/MCreator-Examples/Mo-Tool-Tiers/wiki/List-of-Tool-Tiers)
+
 # When block destroyed by player
 It is possible to use this trigger for the block element and make items drop when a player breaks the block.  
 
